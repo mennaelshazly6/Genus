@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Genues | Contact Us</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<!-- Navbar -->
+<header>
+    <nav class="navbar">
+        <div class="logo">📚 Genues</div>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="books.html">Books</a></li>
+            <li><a href="categories.html">Categories</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <button id="darkModeBtn">🌙</button>
+    </nav>
+</header>
+
+<!-- Header -->
+<section class="page-header">
+    <h1>Contact Us</h1>
+    <p>We would love to hear from you.</p>
+</section>
+
+<!-- Contact Form -->
+<section class="contact-section">
+
+    <form id="contactForm" class="contact-form">
+
+        <input
+            type="text"
+            id="name"
+            placeholder="Your Name"
+        >
+
+        <input
+            type="email"
+            id="email"
+            placeholder="Your Email"
+        >
+
+        <input
+            type="text"
+            id="subject"
+            placeholder="Subject"
+        >
+
+        <textarea
+            id="message"
+            rows="6"
+            placeholder="Your Message">
+        </textarea>
+
+        <button type="submit" class="btn">
+            Send Message
+        </button>
+
+        <p id="successMessage"></p>
+
+    </form>
+
+</section>
+
+<!-- Footer -->
+<footer>
+
+    <div class="social-icons">
+
+        <a href="#">
+            <i class="fab fa-facebook"></i>
+        </a>
+
+        <a href="#">
+            <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="#">
+            <i class="fab fa-twitter"></i>
+        </a>
+
+    </div>
+
+    <p>
+        © 2026 Genues. All Rights Reserved.
+    </p>
+
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

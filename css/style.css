@@ -1,0 +1,798 @@
+[6/21/2026 9:30 AM] Menna Elshazly: /* ==================================
+GOOGLE FONT
+================================== */
+:root{
+–primary:#0F172A;
+–secondary:#1E293B;
+–accent:#D4AF37;
+–accent-light:#F5D76E;
+–white:#FFFFFF;
+–light:#F8FAFC;
+–text:#334155;
+–shadow:0 10px 30px rgba(0,0,0,.08);
+}
+/* ==================================
+RESET
+================================== */
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+html{
+scroll-behavior:smooth;
+}
+body{
+font-family:‘Poppins’,sans-serif;
+background:var(–light);
+color:var(–text);
+overflow-x:hidden;
+line-height:1.7;
+}
+img{
+max-width:100%;
+display:block;
+}
+/* ==================================
+NAVBAR
+================================== */
+.navbar{
+background:
+rgba(15,23,42,.96);
+
+backdrop-filter:blur(12px);
+
+display:flex;
+
+justify-content:
+space-between;
+
+align-items:center;
+
+padding:20px 8%;
+
+position:sticky;
+
+top:0;
+
+z-index:1000;
+
+box-shadow:
+0 8px 25px
+rgba(0,0,0,.15);
+}
+.logo{
+color:white;
+
+font-size:1.8rem;
+
+font-weight:700;
+
+letter-spacing:1px;
+}
+.nav-links{
+display:flex;
+
+gap:30px;
+
+list-style:none;
+}
+.nav-links a{
+color:white;
+
+text-decoration:none;
+
+font-weight:500;
+
+position:relative;
+
+transition:.3s;
+}
+.nav-links a::after{
+content:'';
+
+position:absolute;
+
+left:0;
+
+bottom:-6px;
+
+width:0;
+
+height:2px;
+
+background:
+var(--accent);
+
+transition:.4s;
+}
+.nav-links a:hover::after{
+width:100%;
+}
+#darkModeBtn{
+background:
+var(--accent);
+
+border:none;
+
+width:45px;
+
+height:45px;
+
+border-radius:50%;
+
+cursor:pointer;
+
+font-size:18px;
+}
+/* ==================================
+HERO
+================================== */
+.hero{
+min-height:90vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+padding:20px;
+
+background:
+linear-gradient(
+rgba(15,23,42,.78),
+rgba(15,23,42,.78)),
+url("../images/hero-banner.jpg");
+
+background-size:cover;
+
+background-position:center;
+}
+.hero-content{
+max-width:850px;
+
+color:white;
+}
+.hero-content h1{
+font-size:4rem;
+
+font-weight:800;
+
+margin-bottom:20px;
+}
+.hero-content p{
+font-size:1.2rem;
+
+color:#e2e8f0;
+
+margin-bottom:30px;
+}
+/* ==================================
+BUTTONS
+================================== */
+.btn,
+.btn-small{
+display:inline-block;
+
+background:
+linear-gradient(
+135deg,
+var(--accent),
+var(--accent-light));
+
+color:var(--primary);
+
+text-decoration:none;
+
+font-weight:600;
+
+border:none;
+
+border-radius:10px;
+
+cursor:pointer;
+
+transition:.4s;
+}
+.btn{
+padding:14px 28px;
+}
+.btn-small{
+padding:10px 20px;
+}
+.btn:hover,
+.btn-small:hover{
+transform:
+translateY(-4px);
+
+box-shadow:
+0 12px 25px
+rgba(212,175,55,.4);
+}
+/* ==================================
+PAGE HEADER
+================================== */
+.page-header{
+text-align:center;
+
+padding:80px 20px;
+}
+.page-header h1{
+font-size:3rem;
+
+color:var(--primary);
+
+margin-bottom:10px;
+}
+.page-header p{
+color:#64748b;
+}
+/* ==================================
+SECTION TITLES
+================================== */
+h2{
+text-align:center;
+
+margin-bottom:40px;
+
+color:var(--primary);
+
+font-size:2.3rem;
+
+position:relative;
+}
+h2::after{
+content:'';
+
+position:absolute;
+
+left:50%;
+
+transform:
+translateX(-50%);
+
+bottom:-12px;
+
+width:80px;
+
+height:4px;
+
+border-radius:20px;
+
+background:
+var(--accent);
+}
+/* ==================================
+SLIDER
+================================== */
+.slider-section{
+padding:80px 8%;
+}
+.slider{
+margin-top:40px;
+}
+.slider img{
+width:100%;
+
+height:550px;
+
+object-fit:cover;
+
+border-radius:20px;
+
+box-shadow:
+0 15px 35px
+rgba(0,0,0,.15);
+}
+/* ==================================
+BOOKS GRID
+================================== */
+.books-container{
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(260px,1fr));
+
+gap:30px;
+
+padding:60px 8%;
+}
+.book-card{
+background:white;
+
+border-radius:20px;
+
+overflow:hidden;
+
+box-shadow:
+var(--shadow);
+
+transition:.4s;
+}
+.book-card:hover{
+transform:
+translateY(-12px);
+
+box-shadow:
+0 25px 45px
+rgba(0,0,0,.15);
+}
+.book-card img{
+width:100%;
+
+height:340px;
+
+object-fit:cover;
+
+transition:.5s;
+}
+.book-card:hover img{
+transform:scale(1.05);
+}
+.book-card h3{
+color:var(--primary);
+
+margin:20px 20px 10px;
+
+font-size:1.3rem;
+}
+.book-card p{
+[6/21/2026 9:30 AM] Menna Elshazly: margin:0 20px;
+
+color:#64748b;
+}
+.book-card span{
+display:block;
+
+margin:15px 20px;
+
+color:var(--accent);
+
+font-size:1.2rem;
+
+font-weight:700;
+}
+.book-card .btn-small{
+margin:0 20px 25px;
+}
+/* ==================================
+SEARCH
+================================== */
+.search-section{
+text-align:center;
+
+padding:30px;
+}
+#searchInput{
+width:100%;
+
+max-width:550px;
+
+padding:15px 20px;
+
+border-radius:12px;
+
+border:1px solid #dbeafe;
+
+font-size:1rem;
+
+outline:none;
+
+transition:.3s;
+}
+#searchInput:focus{
+border-color:
+var(--accent);
+
+box-shadow:
+0 0 10px
+rgba(212,175,55,.3);
+}
+[6/21/2026 9:35 AM] Menna Elshazly: /* ==================================
+CATEGORY FILTER
+================================== */
+.category-buttons{
+text-align:center;
+
+padding:20px;
+}
+.filter-btn{
+background:white;
+
+color:var(--primary);
+
+border:2px solid var(--accent);
+
+padding:12px 22px;
+
+margin:8px;
+
+border-radius:30px;
+
+cursor:pointer;
+
+font-weight:600;
+
+transition:.4s;
+}
+.filter-btn:hover{
+background:var(--accent);
+
+color:var(--primary);
+
+transform:translateY(-3px);
+}
+/* ==================================
+ABOUT SECTION
+================================== */
+.about-section{
+display:flex;
+
+align-items:center;
+
+gap:60px;
+
+padding:100px 8%;
+}
+.about-image,
+.about-content{
+flex:1;
+}
+.about-image img{
+border-radius:25px;
+
+box-shadow:
+0 20px 40px
+rgba(0,0,0,.12);
+}
+.about-content h2{
+text-align:left;
+}
+.about-content h2::after{
+left:0;
+
+transform:none;
+}
+.about-content p{
+margin-bottom:20px;
+
+color:#64748b;
+
+font-size:1.05rem;
+}
+/* ==================================
+MISSION
+================================== */
+.mission-section{
+padding:80px 8%;
+
+text-align:center;
+
+background:white;
+}
+.mission-section p{
+max-width:800px;
+
+margin:auto;
+
+font-size:1.1rem;
+}
+/* ==================================
+FEATURES
+================================== */
+.features-container{
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+
+gap:30px;
+
+padding:60px 8%;
+}
+.feature-card{
+background:white;
+
+padding:35px;
+
+text-align:center;
+
+border-radius:20px;
+
+box-shadow:
+0 10px 25px
+rgba(0,0,0,.08);
+
+transition:.4s;
+}
+.feature-card:hover{
+transform:
+translateY(-10px);
+}
+.feature-card i{
+font-size:45px;
+
+color:var(--accent);
+
+margin-bottom:20px;
+}
+.feature-card h3{
+color:var(--primary);
+
+margin-bottom:15px;
+}
+.feature-card p{
+color:#64748b;
+}
+/* ==================================
+CONTACT
+================================== */
+.contact-section{
+padding:80px 8%;
+}
+.contact-form{
+max-width:750px;
+
+margin:auto;
+
+background:white;
+
+padding:40px;
+
+border-radius:25px;
+
+box-shadow:
+0 15px 35px
+rgba(0,0,0,.08);
+}
+.contact-form input,
+.contact-form textarea{
+width:100%;
+
+padding:15px;
+
+margin-bottom:20px;
+
+border:1px solid #e2e8f0;
+
+border-radius:12px;
+
+font-family:'Poppins',sans-serif;
+
+transition:.3s;
+}
+.contact-form input:focus,
+.contact-form textarea:focus{
+outline:none;
+
+border-color:var(--accent);
+
+box-shadow:
+0 0 12px
+rgba(212,175,55,.25);
+}
+#successMessage{
+margin-top:15px;
+
+color:green;
+
+font-weight:600;
+}
+/* ==================================
+BOOK DETAILS
+================================== */
+.details-section{
+display:flex;
+
+gap:60px;
+
+align-items:center;
+
+padding:100px 8%;
+}
+.details-image img{
+width:380px;
+
+border-radius:25px;
+
+box-shadow:
+0 20px 40px
+rgba(0,0,0,.15);
+}
+.details-content h1{
+color:var(--primary);
+
+font-size:3rem;
+
+margin-bottom:10px;
+}
+.details-content h3{
+color:#64748b;
+
+margin-bottom:20px;
+}
+.details-content p{
+margin-bottom:25px;
+}
+.rating{
+color:#f59e0b;
+
+font-size:1.5rem;
+
+margin-bottom:25px;
+}
+/* ==================================
+FOOTER
+================================== */
+footer{
+background:var(--primary);
+
+color:white;
+
+text-align:center;
+
+padding:50px 20px;
+}
+.social-icons{
+margin-bottom:20px;
+}
+.social-icons a{
+color:var(--accent);
+
+font-size:24px;
+
+margin:0 12px;
+
+transition:.3s;
+}
+.social-icons a:hover{
+transform:
+translateY(-5px);
+}
+/* ==================================
+DARK MODE
+================================== */
+.dark{
+background:#020617;
+
+color:white;
+}
+.dark .page-header h1,
+.dark h2,
+.dark .details-content h1,
+.dark .book-card h3,
+.dark .feature-card h3{
+color:white;
+}
+.dark .book-card,
+.dark .feature-card,
+.dark .contact-form,
+.dark .mission-section{
+background:#0F172A;
+
+color:white;
+
+border:1px solid
+rgba(212,175,55,.12);
+}
+.dark .book-card p,
+.dark .feature-card p,
+.dark .about-content p,
+.dark .details-content h3{
+color:#cbd5e1;
+}
+.dark input,
+.dark textarea{
+background:#1E293B;
+
+color:white;
+
+border:1px solid #334155;
+}
+.dark .filter-btn{
+background:#0F172A;
+
+color:white;
+}
+/* ==================================
+TABLET
+================================== */
+@media(max-width:768px){
+.navbar{
+
+    flex-direction:column;
+[6/21/2026 9:35 AM] Menna Elshazly: gap:15px;
+}
+
+.nav-links{
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+}
+
+.hero-content h1{
+
+    font-size:2.5rem;
+}
+
+.about-section,
+.details-section{
+
+    flex-direction:column;
+}
+
+.about-content h2{
+
+    text-align:center;
+}
+
+.about-content h2::after{
+
+    left:50%;
+
+    transform:
+    translateX(-50%);
+}
+
+.details-image img{
+
+    width:100%;
+    max-width:380px;
+}
+}
+/* ==================================
+MOBILE
+================================== */
+@media(max-width:480px){
+.hero{
+
+    min-height:75vh;
+}
+
+.hero-content h1{
+
+    font-size:2rem;
+}
+
+.hero-content p{
+
+    font-size:.95rem;
+}
+
+.page-header h1{
+
+    font-size:2rem;
+}
+
+.slider img{
+
+    height:250px;
+}
+
+.book-card img{
+
+    height:280px;
+}
+
+.contact-form{
+
+    padding:25px;
+}
+
+.btn,
+.btn-small{
+
+    width:100%;
+
+    text-align:center;
+}
+
+.filter-btn{
+
+    width:100%;
+}
+}
